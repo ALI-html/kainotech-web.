@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Babylonian Color Palette */
+    --lapis-deep: 210 55% 23%;
+    --ishtar-gold: 43 55% 54%;
+    --cuneiform-clay: 25 55% 47%;
+    --ziggurat-obsidian: 210 45% 8%;
+    --parchment-sand: 40 33% 93%;
+    --ashur-white: 36 18% 90%;
+    --euphrates-gray: 210 18% 62%;
+    --mesopotamian-emerald: 152 51% 36%;
+    --babylonian-crimson: 350 62% 39%;
+
+    /* shadcn/ui theme mapping */
+    --background: 210 45% 8%;
+    --foreground: 36 18% 90%;
+    --card: 210 55% 14%;
+    --card-foreground: 36 18% 90%;
+    --popover: 210 55% 14%;
+    --popover-foreground: 36 18% 90%;
+    --primary: 43 55% 54%;
+    --primary-foreground: 210 45% 8%;
+    --secondary: 210 55% 23%;
+    --secondary-foreground: 36 18% 90%;
+    --muted: 210 30% 20%;
+    --muted-foreground: 210 18% 62%;
+    --accent: 25 55% 47%;
+    --accent-foreground: 36 18% 90%;
+    --destructive: 350 62% 39%;
+    --destructive-foreground: 36 18% 90%;
+    --border: 210 30% 25%;
+    --input: 210 30% 20%;
+    --ring: 43 55% 54%;
+    --radius: 0.625rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[#0D1B2A] text-[#E8E4DC] antialiased;
+    font-family: 'Cairo', 'Inter', sans-serif;
+  }
+
+  body[dir="ltr"] {
+    font-family: 'Inter', 'Space Grotesk', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cairo', 'Space Grotesk', sans-serif;
+  }
+
+  body[dir="ltr"] h1,
+  body[dir="ltr"] h2,
+  body[dir="ltr"] h3,
+  body[dir="ltr"] h4,
+  body[dir="ltr"] h5,
+  body[dir="ltr"] h6 {
+    font-family: 'Space Grotesk', 'Inter', sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-ar {
+    font-family: 'Cairo', sans-serif;
+  }
+
+  .font-en {
+    font-family: 'Space Grotesk', 'Inter', sans-serif;
+  }
+
+  .text-gradient-gold {
+    background: linear-gradient(135deg, #C9A84C 0%, #E8D5A3 50%, #C9A84C 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bg-gradient-dark {
+    background: linear-gradient(180deg, #0D1B2A 0%, #0a1520 100%);
+  }
+
+  .border-gradient-gold {
+    border-image: linear-gradient(135deg, #C9A84C, #E8D5A3, #C9A84C) 1;
+  }
+
+  .glow-gold {
+    box-shadow: 0 0 20px rgba(201, 168, 76, 0.3), 0 0 60px rgba(201, 168, 76, 0.1);
+  }
+
+  .glow-blue {
+    box-shadow: 0 0 20px rgba(27, 58, 92, 0.5), 0 0 60px rgba(27, 58, 92, 0.2);
+  }
+}
